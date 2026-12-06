@@ -1,5 +1,5 @@
 {% set name = "splinecalib" %}
-{% set version = "0.0.13" %}
+{% set version = "0.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: b14e47388a4c012aa99c085fcad68404e01c09a09234c6e6a4aab0cb8fd406b2
+  sha256: acc939e4a53f704f94f209c96be6e01721442c67b68f9797d5884d2dfd988cc4
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
-  number: 4
+  number: 0
 
 requirements:
   build:
